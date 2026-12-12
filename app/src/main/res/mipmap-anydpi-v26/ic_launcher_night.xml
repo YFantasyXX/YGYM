@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  夜间入口的图标：黑底 + 夜间前景图。
+
+  前景必须用独立的 @mipmap/ic_launcher_foreground_night，不能复用日间那张
+  @mipmap/ic_launcher_foreground。桌面会按「包名 + 资源 id」缓存 Drawable，
+  两个 alias 共用同一个 id 时，切主题可能拿到上一次缓存的日间红圈，
+  表现就是「黑底上贴了一个红圈」。独立 id + 不带 night 限定，
+  保证选了哪个 alias 就一定拿到哪套图，不再依赖系统 uiMode 的解析时机。
+-->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background_night" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground_night" />
+</adaptive-icon>

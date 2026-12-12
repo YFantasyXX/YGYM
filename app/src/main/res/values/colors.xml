@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 与图标母版四角同色：遮罩裁掉的圆角处不会露出别的颜色 -->
+    <color name="ic_launcher_background">#FEFEFE</color>
+    <!-- 夜间 alias 的底色：不带 night 限定符，换了组件就一定是这个色 -->
+    <color name="ic_launcher_background_night">#000000</color>
+</resources>
